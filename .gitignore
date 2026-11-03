@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.env*
+!.env.example
+*.env
+.dev.vars
+.admin-token
+.wrangler/
+.vercel/
+dist/
+*.bak-*
+*.log
